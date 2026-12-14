@@ -3,7 +3,7 @@ const CONFIG = {
   secretPassword: '2008',
   birthdayPersonName: 'Nepale',
   envelopeInitial: 'N',
-  targetDateIST: '2026-10-15T00:00:00+05:30',
+  targetDateIST: '2026-12-15T00:00:00+05:30',
   // Custom MP3/OGG file add karne ke liye path set karein, jaise:
   // musicFile: 'assets/audio/romantic-birthday.mp3',
   musicFile: '',
